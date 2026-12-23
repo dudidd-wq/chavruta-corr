@@ -2,8 +2,8 @@
 
 Computer-suggested correlations (hypothesis layer) between Chavruta reader units, from multilingual-e5-small embeddings.
 
-- Units: 161,660
-- Links: 1,286,527 (top-8 per unit, cosine >= 0.92)
+- Units: 162,213
+- Links: 1,290,950 (top-8 per unit, cosine >= 0.92)
 - Shards: 64 JSONP files, data/corr/NN.js, shard = crc32(utf8(uid)) % 64
 - Index: data/corr/index.js (slug and book-name tables)
 
